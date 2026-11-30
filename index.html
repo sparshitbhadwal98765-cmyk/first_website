@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f4ef" />
+    <meta name="description" content="Find a home that feels like yours with Haven." />
+    <title>Haven — Find your place</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Haven home">
+        <span class="brand-mark" aria-hidden="true">h</span>
+        <span>haven<span class="brand-period">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#homes">Explore homes</a>
+        <a class="nav-link" href="#how-it-works">How it works</a>
+        <a class="nav-link" href="#about">About Haven</a>
+      </nav>
+      <a class="header-cta" href="#homes">Find a home <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> A more thoughtful way to move</p>
+          <h1 id="hero-title">Find a place<br />that feels like <em>yours.</em></h1>
+          <p class="hero-description">Good homes, clear details, and a little more confidence at every step.</p>
+          <a class="button button-light" href="#homes">Explore homes <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-caption"><span>01 / 03</span><span>Considered homes for the way you live</span></div>
+      </section>
+
+      <section class="search-section" aria-label="Search properties">
+        <div class="search-card">
+          <div class="search-tabs" role="group" aria-label="Listing type">
+            <button class="search-tab selected" type="button" data-mode="Buy" aria-pressed="true">Buy</button>
+            <button class="search-tab" type="button" data-mode="Rent" aria-pressed="false">Rent</button>
+          </div>
+          <form id="search-form" class="search-form">
+            <label class="search-field location-field">
+              <span class="field-icon" aria-hidden="true">⌖</span>
+              <span class="field-content"><span class="field-label">Where</span><input id="location-input" type="search" placeholder="City, neighbourhood, or pincode" autocomplete="off" /></span>
+            </label>
+            <label class="search-field">
+              <span class="field-icon" aria-hidden="true">⌂</span>
+              <span class="field-content"><span class="field-label">Home type</span><select id="type-select"><option value="all">Any home</option><option value="Apartment">Apartment</option><option value="Villa">Villa</option><option value="House">House</option></select></span>
+            </label>
+            <label class="search-field budget-field">
+              <span class="field-icon" aria-hidden="true">₹</span>
+              <span class="field-content"><span class="field-label">Budget</span><select id="budget-select"><option value="all">Any budget</option><option value="10000000">Up to ₹1 Cr</option><option value="20000000">Up to ₹2 Cr</option><option value="40000000">Up to ₹4 Cr</option></select></span>
+            </label>
+            <button class="button search-button" type="submit"><span class="search-glass" aria-hidden="true"></span> Search homes</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="homes-section section-wrap" id="homes" aria-labelledby="homes-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow eyebrow-dark">A good place to begin</p>
+            <h2 id="homes-title">Homes worth coming home to<span class="brand-period">.</span></h2>
+          </div>
+          <div class="results-tools">
+            <span id="results-count" class="results-count" aria-live="polite"></span>
+            <label class="sort-control"><span class="sr-only">Sort homes</span><select id="sort-select"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option></select></label>
+          </div>
+        </div>
+        <div id="property-grid" class="property-grid" aria-live="polite"></div>
+        <p id="empty-state" class="empty-state" hidden>No homes match those filters yet. Try a different location or budget.</p>
+        <p class="demo-note"><span aria-hidden="true">ⓘ</span> This is a static preview. Listings and prices are illustrative and are not verified market inventory.</p>
+      </section>
+
+      <section class="promise-section" id="how-it-works">
+        <div class="promise-heading">
+          <p class="eyebrow">The Haven difference</p>
+          <h2>Less guesswork.<br /><em>More home.</em></h2>
+        </div>
+        <div class="promise-list">
+          <article class="promise-item"><span class="promise-number">01</span><div><h3>Details that make sense</h3><p>Clear pricing and practical information, presented with care.</p></div><span class="promise-arrow" aria-hidden="true">↗</span></article>
+          <article class="promise-item"><span class="promise-number">02</span><div><h3>Room to explore</h3><p>Save a favourite, compare your options, and take your time.</p></div><span class="promise-arrow" aria-hidden="true">↗</span></article>
+          <article class="promise-item"><span class="promise-number">03</span><div><h3>A calmer next step</h3><p>Start with the homes that fit and decide what feels right for you.</p></div><span class="promise-arrow" aria-hidden="true">↗</span></article>
+        </div>
+      </section>
+
+      <section class="closing-section" id="about">
+        <p class="eyebrow">Make room for what matters</p>
+        <h2>Your next chapter<br />starts <em>at home.</em></h2>
+        <a class="button button-light" href="#homes">See the collection <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">h</span><span>haven<span class="brand-period">.</span></span></a>
+      <p>Thoughtful homes. Clear choices.</p>
+      <span class="footer-copy">© <span id="current-year"></span> Haven · Static preview</span>
+    </footer>
+
+    <dialog id="property-dialog" class="property-dialog" aria-labelledby="dialog-title">
+      <button id="dialog-close" class="dialog-close" type="button" aria-label="Close details">×</button>
+      <img id="dialog-image" class="dialog-image" alt="" />
+      <div class="dialog-content">
+        <p id="dialog-kicker" class="eyebrow eyebrow-dark"></p>
+        <h2 id="dialog-title"></h2>
+        <p id="dialog-location" class="dialog-location"></p>
+        <p id="dialog-price" class="dialog-price"></p>
+        <p id="dialog-description" class="dialog-description"></p>
+        <div id="dialog-features" class="dialog-features"></div>
+        <p class="dialog-note">Demo details only. This static preview does not send inquiries or save changes to a shared database.</p>
+      </div>
+    </dialog>
+  </body>
+</html>
